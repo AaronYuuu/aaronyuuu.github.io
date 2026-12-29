@@ -3,112 +3,288 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Aaron Yu — biomedical engineering, clinical AI, research." />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%8B%3C/text%3E%3C/svg%3E"
+    <meta
+      name="description"
+      content="Aaron Yu is co-founder and CTO of Amano and a biomedical engineering and health sciences student at McMaster, working on cognitive wellness and clinical AI."
     />
+    <meta name="theme-color" content="#8ecbe2" />
     <title>Aaron Yu</title>
+    <link rel="icon" type="image/svg+xml" href="beluga.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=Instrument+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="page">
-      <section class="profile" aria-labelledby="name">
-        <h1 id="name">Aaron Yu</h1>
-        <p class="eyebrow">Biomedical Engineering + Health Sciences @ McMaster</p>
+    <header class="hero">
+      <nav class="wrap nav" aria-label="Sections">
+        <a href="#amano">Amano</a>
+        <a href="#research">Research</a>
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-        <nav class="links" aria-label="External links">
-          <a href="https://github.com/AaronYuuu" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://www.strava.com/athletes/83802771" target="_blank" rel="noreferrer">Strava</a>
-          <a href="https://x.com/aaronyu06" target="_blank" rel="noreferrer">X</a>
-          <a href="mailto:yua61@mcmaster.ca">Email</a>
-        </nav>
-
-        <p class="intro">
-          I am interested in the integration of artificial intelligence and clinical medicine. My
-          primary objective is to translate technical innovation into tangible, equitable
-          improvements in patient care through accessible healthtech and machine learning. I'd love
-          to connect with anyone.
+      <div class="wrap intro">
+        <h1>Aaron Yu</h1>
+        <p class="role">
+          Co-founder and CTO at Amano. Biomedical Engineering and Health Sciences at McMaster.
         </p>
+        <p>
+          I want to make an impact and change lives, and I think that starts with meeting people:
+          hearing how they live, wherever in the world they are, and building what would help.
+        </p>
+      </div>
 
-        <section class="section">
-          <h2>Experiences</h2>
-          <ul>
-            <li>
-              I'm currently working on developing low-cost, mechanical-only hearing aids at
-              <a href="https://www.amanolabs.com/" target="_blank" rel="noreferrer">Amano</a>.
-            </li>
-            <li>
-              I've worked at
-              <a href="https://ebaim.org/" target="_blank" rel="noreferrer">EBAiM</a> on
-              the integration of AI with GRADE principles and systematic reviews.
-            </li>
-            <li>
-              I've also worked on data analysis and machine learning in
-              neurotrauma and received a research award.
-            </li>
-            <li>
-              I worked on
-              <a href="https://doi.org/10.64898/2026.01.19.26344287" target="_blank" rel="noreferrer"
-                >benchmarking LLMs</a
-              >
-              with the Courtot Lab funded by NSERC.
-            </li>
-          </ul>
-        </section>
+      <svg class="scene" viewBox="0 0 1440 560" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2f8fb0" /><stop offset="1" stop-color="#0b3f5c" />
+          </linearGradient>
+          <linearGradient id="under" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#9fdbe6" stop-opacity=".75" /><stop offset="1" stop-color="#2f8fb0" stop-opacity="0" />
+          </linearGradient>
+          <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8fc3da" /><stop offset="1" stop-color="#5fa9c8" />
+          </linearGradient>
+        </defs>
+        <circle cx="700" cy="338" r="46" fill="#fff6ea" />
+        <!-- far range -->
+        <path fill="#b9d5e2" d="M0 372L90 330L170 348L280 296L372 340L470 318L590 356L720 334L840 352L960 300L1080 336L1210 280L1320 326L1440 298V400H0Z" />
+        <path fill="#e3eff3" d="M280 296L372 340L330 334L300 344L262 330L232 340L210 330ZM1210 280L1320 326L1270 318L1236 334L1196 314L1150 324L1130 312Z" />
+        <!-- small berg -->
+        <path fill="#f4fafb" d="M470 400L496 358L540 346L566 366L606 372L640 400Z" />
+        <path fill="url(#shade)" d="M540 346L566 366L606 372L640 400H556L548 372Z" />
+        <!-- main berg -->
+        <path fill="#fbfeff" d="M850 404L884 300L936 262L968 168L1030 112L1078 150L1118 138L1172 214L1232 246L1262 326L1318 356L1346 404Z" />
+        <path fill="url(#shade)" d="M1030 112L1078 150L1118 138L1172 214L1232 246L1262 326L1318 356L1346 404H1106L1122 330L1080 268L1092 206L1050 168Z" />
+        <path fill="#cfe7f0" d="M968 168L1030 112L1050 168L1092 206L1080 268L1040 236L1010 252L992 206ZM884 300L936 262L960 304L930 352L940 404H850Z" />
+        <rect y="400" width="1440" height="160" fill="url(#sea)" />
+        <path fill="url(#under)" d="M838 402H1360L1300 470L1236 500L1180 560H1010L948 506L880 470Z" />
+        <path fill="url(#under)" opacity=".7" d="M464 402H646L600 446L540 462L496 436Z" />
+        <g fill="none" stroke="#d9f1f6" stroke-width="3" stroke-linecap="round" opacity=".75">
+          <path d="M838 404H1360M464 402H646M690 414H746M704 428H734M120 420H210M300 446H352M700 470H770M1384 432H1430" />
+        </g>
+      </svg>
+    </header>
 
-        <section class="section">
-          <h2>Some of my past projects</h2>
-          <ul>
-            <li>NBA win predictor</li>
-            <li>
-              <a href="https://resistancemodel.streamlit.app/" target="_blank" rel="noreferrer"
-                >Chemotherapy simulator</a
-              >
-            </li>
-            <li>Surgery path predictor</li>
-          </ul>
-        </section>
+    <main>
+      <section class="sea" id="amano">
+        <div class="wrap amano">
+          <div>
+            <h2>Building Amano for cognitive wellness</h2>
+            <p class="meta">Co-founder and CTO, January 2026 to present</p>
+          </div>
+          <div class="lead">
+            <p>
+              <a href="https://www.amanolabs.com/" target="_blank" rel="noreferrer">Amano</a> is a
+              personalized wellness company. We’re building technology that helps people understand
+              their cognitive performance and look after their brain health day to day.
+            </p>
+            <p>
+              I lead the technology. In spring 2026 we took the company to San Francisco for the
+              Founders, Inc. Canopy program, building and testing prototypes on site.
+            </p>
+          </div>
+        </div>
       </section>
+
+      <svg class="edge" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#7fc0d6" d="M0 40L120 22L260 34L400 14L560 30L700 18L860 36L1010 16L1180 32L1310 18L1440 30V60H0Z" />
+        <path fill="#fff" d="M0 52L120 34L260 48L400 28L560 46L700 32L860 50L1010 30L1180 48L1310 32L1440 46V70H0Z" />
+      </svg>
+
+      <div class="ice">
+        <section class="wrap" id="research">
+          <h2>Research</h2>
+          <ol class="entries">
+            <li>
+              <p class="meta">July 2025 to present</p>
+              <div>
+                <h3>St. Michael’s Hospital, Toronto</h3>
+                <p class="post">Research Assistant, neurotrauma</p>
+                <p>
+                  I build multimodal models that predict outcomes after traumatic brain injury from
+                  limited intake data and intracranial pressure monitoring. I also built an automated
+                  brain tumour segmentation pipeline that cut processing from months to days.
+                </p>
+              </div>
+            </li>
+            <li>
+              <p class="meta">December 2025 to present</p>
+              <div>
+                <h3>
+                  <a href="https://ebaim.org/" target="_blank" rel="noreferrer">Evidence-Based AI in Medicine (EBAiM)</a>
+                </h3>
+                <p class="post">Research Manager</p>
+                <p>
+                  I manage a team of more than 50 researchers across four systematic reviews on
+                  medical AI governance, including how AI fits with GRADE principles.
+                </p>
+              </div>
+            </li>
+            <li>
+              <p class="meta">September 2025 to present</p>
+              <div>
+                <h3>European Association for Endoscopic Surgery</h3>
+                <p class="post">Associate Systematic Reviewer, Guidelines Committee</p>
+              </div>
+            </li>
+            <li>
+              <p class="meta">February 2025 to present</p>
+              <div>
+                <h3>McMaster University, General Surgery</h3>
+                <p class="post">Research Assistant</p>
+              </div>
+            </li>
+            <li>
+              <p class="meta">May to August 2025</p>
+              <div>
+                <h3>Courtot Lab, Ontario Institute for Cancer Research</h3>
+                <p class="post">Machine Learning Researcher, funded by an NSERC USRA</p>
+                <p>
+                  I built a framework to benchmark how well large language models extract structured
+                  data from genetic lab reports.
+                </p>
+                <p class="paper">
+                  <a href="https://doi.org/10.64898/2026.01.19.26344287" target="_blank" rel="noreferrer">Benchmarking LLM-based Information Extraction Tools for Medical Documents</a><br />
+                  Yu A, Weile J, Courtot M. Preprint, January 2026.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="wrap" id="work">
+          <h2>Work and leadership</h2>
+          <ol class="entries">
+            <li>
+              <p class="meta">September to December 2025</p>
+              <div>
+                <h3>RBC Borealis</h3>
+                <p class="post">Machine Learning Engineer</p>
+              </div>
+            </li>
+            <li>
+              <p class="meta">July 2025 to present</p>
+              <div>
+                <h3>Canadian Undergraduate Conference on Healthcare</h3>
+                <p class="post">President and External Ambassador, McMaster</p>
+                <p>
+                  I raised $6,000 to send more than 30 delegates to the conference and started a
+                  program that matches McMaster students with volunteer work in Hamilton.
+                </p>
+              </div>
+            </li>
+            <li>
+              <p class="meta">May 2025 to present</p>
+              <div>
+                <h3>Dr. Curnew Cardiology Clinic</h3>
+                <p class="post">AI Implementation Lead</p>
+                <p>
+                  I work with patients at the front desk and set up digital tools that give staff
+                  more time with them.
+                </p>
+              </div>
+            </li>
+            <li>
+              <p class="meta">May to November 2025</p>
+              <div>
+                <h3>The Clinic @ McMaster</h3>
+                <p class="post">Residency Program Member</p>
+                <p>One of 10 teams chosen from more than 80 for McMaster’s startup incubator.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <div class="wrap pair">
+          <section id="projects">
+            <h2>Projects</h2>
+            <ul>
+              <li>
+                <a href="https://resistancemodel.streamlit.app/" target="_blank" rel="noreferrer">Chemotherapy simulator</a>
+              </li>
+              <li>NBA win predictor</li>
+              <li>Surgery path predictor</li>
+            </ul>
+          </section>
+          <section id="awards">
+            <h2>Awards</h2>
+            <ul>
+              <li>Unity Health Brain Health and Wellness Award, 2026</li>
+              <li>NSERC Undergraduate Student Research Award, 2025</li>
+              <li>First place, University of Toronto Medical Biophysics summer poster competition, 2025</li>
+            </ul>
+          </section>
+        </div>
+      </div>
     </main>
+
+    <footer id="contact">
+      <div class="wrap">
+        <div>
+          <h2>Say hello, from anywhere</h2>
+          <p>
+            Meeting people is the best part of what I do. If you want to swap ideas or tell me what
+            life is like where you are, please write.
+          </p>
+          <p class="mail"><a href="mailto:yua61@mcmaster.ca">yua61@mcmaster.ca</a></p>
+          <nav aria-label="Profiles">
+            <a href="https://github.com/AaronYuuu" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/yuaaron1" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://x.com/aaronyu06" target="_blank" rel="noreferrer">X</a>
+            <a href="https://www.strava.com/athletes/83802771" target="_blank" rel="noreferrer">Strava</a>
+          </nav>
+        </div>
+        <img src="beluga.svg" alt="" width="240" height="104" />
+      </div>
+    </footer>
+
     <div class="beluga-cursor" aria-hidden="true"></div>
     <script>
       const beluga = document.querySelector(".beluga-cursor");
 
-      if (beluga && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-        let mouseX = window.innerWidth / 2;
-        let mouseY = window.innerHeight / 2;
-        let x = mouseX;
-        let y = mouseY;
+      if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+        let mouseX = 0;
+        let mouseY = 0;
+        let x = 0;
+        let y = 0;
+        let running = false;
 
         const tick = () => {
-          x += (mouseX - x) * 0.14;
-          y += (mouseY - y) * 0.14;
-
-          const dx = mouseX - x;
-          const tilt = Math.max(-16, Math.min(16, dx * 0.25));
-          beluga.style.transform = `translate(${x}px, ${y}px) rotate(${tilt}deg)`;
-
-          requestAnimationFrame(tick);
+          const ease = calm.matches ? 1 : 0.35;
+          x += (mouseX - x) * ease;
+          y += (mouseY - y) * ease;
+          const tilt = calm.matches ? 0 : Math.max(-16, Math.min(16, (mouseX - x) * 0.25));
+          // Offset so the whale's nose is the point that clicks.
+          beluga.style.transform = `translate(${x - 2}px, ${y - 13}px) rotate(${tilt}deg)`;
+          running = Math.abs(mouseX - x) + Math.abs(mouseY - y) > 0.1;
+          if (running) requestAnimationFrame(tick);
         };
 
         document.addEventListener("mousemove", (event) => {
           mouseX = event.clientX;
           mouseY = event.clientY;
-          beluga.classList.add("is-visible");
+          if (!beluga.classList.contains("is-visible")) {
+            x = mouseX;
+            y = mouseY;
+            beluga.classList.add("is-visible");
+            document.documentElement.classList.add("has-beluga");
+          }
+          if (!running) {
+            running = true;
+            requestAnimationFrame(tick);
+          }
         });
 
-        document.addEventListener("mouseleave", () => {
+        document.documentElement.addEventListener("mouseleave", () => {
           beluga.classList.remove("is-visible");
         });
-
-        requestAnimationFrame(tick);
       }
     </script>
   </body>
