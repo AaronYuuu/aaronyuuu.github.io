@@ -1,287 +1,123 @@
-:root {
-  color-scheme: light;
-  --ink: #0c2c3e;
-  --muted: #466170;
-  --link: #0a6286;
-  --deep: #0b3f5c;
-  --abyss: #062a40;
-  --glow: #a9e4ee;
-  --line: #d5e4ea;
-  --display: "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
-  --body: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  min-width: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   margin: 0;
   background: #fff;
-  color: var(--ink);
-  font: 1.0625rem/1.6 var(--body);
-  overflow-x: clip;
-  -webkit-font-smoothing: antialiased;
+  color: #14303f;
+  font:
+    1.0625rem/1.6 Charter,
+    "Bitstream Charter",
+    Cambria,
+    Georgia,
+    serif;
 }
 
-.wrap {
-  width: min(70rem, 100% - clamp(2.5rem, 10vw, 8rem));
-  margin-inline: auto;
+.horizon {
+  display: block;
+  width: 100%;
+  height: 7.5rem;
+  background: linear-gradient(#b5dbe9, #eef5f6);
+}
+
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 5rem;
 }
 
 h1,
 h2,
-h3,
-p,
-ul,
-ol {
+h3 {
   margin: 0;
+  line-height: 1.25;
 }
 
-ul,
-ol {
-  padding: 0;
-  list-style: none;
-}
-
-h1,
-h2 {
-  font-family: var(--display);
-  font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-  text-wrap: balance;
+h1 {
+  font-size: 2.5rem;
 }
 
 h2 {
-  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+  margin-top: 3rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #a9cbd9;
+  color: #0b3f5c;
+  font-size: 1.5rem;
 }
 
 h3 {
-  font-size: 1.1875rem;
-  font-weight: 600;
-  line-height: 1.35;
+  font-size: 1.0625rem;
+}
+
+p {
+  margin: 0.9rem 0 0;
 }
 
 a {
-  color: var(--link);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
+  color: #0a6286;
+  text-underline-offset: 0.15em;
 }
 
 a:hover {
+  color: #0b3f5c;
   text-decoration-thickness: 2px;
 }
 
 a:focus-visible {
   outline: 2px solid currentColor;
-  outline-offset: 4px;
-  border-radius: 2px;
-}
-
-/* Sky and icebergs */
-.hero {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  min-height: min(100svh, 56rem);
-  background: linear-gradient(#8ecbe2, #cfe6ea 48%, #fbe6da 74%);
-}
-
-.nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1.6rem;
-  padding-top: 1rem;
-}
-
-.nav a,
-footer nav a {
-  padding-block: 0.6rem;
-  color: inherit;
-  font-weight: 500;
-  text-decoration: none;
-}
-
-.nav a:hover,
-footer nav a:hover {
-  text-decoration: underline;
-}
-
-.intro {
-  position: relative;
-  z-index: 1;
-  padding-top: clamp(1.75rem, 7vh, 5rem);
-}
-
-.intro p {
-  max-width: 33rem;
-}
-
-h1 {
-  font-size: clamp(3.25rem, 9vw, 6.5rem);
+  outline-offset: 3px;
 }
 
 .role {
-  margin-block: 1.1rem 0.8rem;
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.4;
+  margin-top: 0.3rem;
+  font-size: 1.125rem;
 }
 
-.scene {
-  position: absolute;
-  inset: auto 0 0;
-  display: block;
-  width: 100%;
-  height: min(72%, 39vw + 6rem);
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin-top: 0.4rem;
 }
 
-/* Open water */
-.sea,
-footer {
-  color: #eaf6f9;
+nav a {
+  padding-block: 0.4rem;
 }
 
-.sea {
-  position: relative;
-  margin-top: -1px;
-  padding-block: clamp(3rem, 7vw, 6rem) clamp(3rem, 6vw, 5rem);
-  background: var(--deep);
-}
-
-.sea a,
-footer a {
-  color: var(--glow);
-}
-
-.amano {
-  display: grid;
-  grid-template-columns: 5fr 6fr;
-  gap: 1.5rem clamp(2rem, 6vw, 5rem);
-}
-
-.meta {
-  color: var(--muted);
-  font-size: 0.9375rem;
-}
-
-.sea .meta {
-  margin-top: 0.9rem;
-  color: #b5d6e2;
-}
-
-.lead {
-  display: grid;
-  gap: 1rem;
-}
-
-.lead p:first-child {
-  font-size: clamp(1.2rem, 2vw, 1.45rem);
-  line-height: 1.45;
-}
-
-/* Ice shelf */
-.edge {
-  display: block;
-  width: 100%;
-  height: clamp(2rem, 5vw, 4.4rem);
-  background: var(--deep);
-}
-
-.ice {
-  position: relative;
-  margin-top: -2px;
-  background: #fff;
-  display: grid;
-  gap: clamp(3.5rem, 7vw, 6rem);
-  padding-block: clamp(2.5rem, 5vw, 4rem) clamp(4rem, 8vw, 7rem);
-}
-
-.entries {
-  margin-top: 1.75rem;
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .entries li {
   display: grid;
-  grid-template-columns: 14rem 1fr;
-  gap: 0.25rem 2rem;
-  padding-block: 1.4rem;
-  border-top: 1px solid var(--line);
-}
-
-.entries .meta {
-  padding-top: 0.15rem;
-}
-
-.entries p:not(.meta) {
-  max-width: 42rem;
-}
-
-.post {
-  color: var(--muted);
-}
-
-.post + p,
-.paper {
-  margin-top: 0.6rem;
-}
-
-.pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem clamp(2rem, 6vw, 5rem);
-}
-
-.pair ul {
+  grid-template-columns: 11rem 1fr;
+  gap: 0 1.5rem;
   margin-top: 1.4rem;
 }
 
-.pair li {
-  padding-block: 0.75rem;
-  border-top: 1px solid var(--line);
+.entries p {
+  margin-top: 0.3rem;
 }
 
-/* Deep water */
-footer {
-  padding-block: clamp(3.5rem, 8vw, 6.5rem);
-  background: linear-gradient(var(--deep), var(--abyss));
+.entries .meta {
+  margin: 0;
 }
 
-footer .wrap {
-  display: grid;
-  grid-template-columns: 3fr 2fr;
-  gap: 2.5rem;
-  align-items: center;
+.meta,
+.post {
+  color: #48626f;
 }
 
-footer p {
-  max-width: 34rem;
-  margin-top: 1rem;
+.meta {
+  font-size: 0.9375rem;
 }
 
-footer .mail {
-  font-size: clamp(1.25rem, 2.6vw, 1.6rem);
+.post {
+  font-style: italic;
 }
 
-footer nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1.6rem;
-  margin-top: 1rem;
-}
-
-footer img {
-  justify-self: end;
-  width: min(100%, 22rem);
-  height: auto;
+#awards li {
+  margin-top: 0.7rem;
 }
 
 /* Beluga cursor */
@@ -329,40 +165,21 @@ footer img {
   }
 }
 
-@media (max-width: 760px) {
-  .hero {
-    min-height: 0;
-    padding-bottom: 17rem;
+@media (max-width: 600px) {
+  .horizon {
+    height: 5.5rem;
   }
 
-  .scene {
-    height: 18rem;
+  main {
+    padding-top: 1.75rem;
   }
 
-  .nav {
-    justify-content: space-between;
-    gap: 0 0.5rem;
-    font-size: 0.9375rem;
-  }
-
-  .amano,
-  .entries li,
-  .pair,
-  footer .wrap {
+  .entries li {
     grid-template-columns: 1fr;
-  }
-
-  footer img {
-    justify-self: start;
-    width: 13rem;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
   .beluga-cursor::before {
     animation: none;
   }
